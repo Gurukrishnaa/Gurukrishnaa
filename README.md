@@ -1,4 +1,16 @@
-![Dino](https://github.com/Gurukrishnaa/Gurukrishnaa/blob/main/images/dino.png)
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="images/dino-banner-transparent-dark.gif"
+    >
+    <img
+      src="images/dino-banner-transparent.gif"
+      alt="Running dino banner"
+      width="100%"
+    >
+  </picture>
+</p>
 
 
 # Hi there, I'm Guru Krishnaa! 
@@ -84,4 +96,4 @@ I'm a passionate developer who loves building cool stuff. I enjoy solving proble
 
 ⭐️ From [Guru Krishnaa](https://github.com/Gurukrishnaa)
 
-![END](https://github.com/Gurukrishnaa/Gurukrishnaa/blob/main/images/end_dino.png)
+![END](https://github.com/Gurukrishnaa/Gurukrishnaa/blob/main/images/dino-footer-campfire.gif)
